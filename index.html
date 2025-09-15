@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planilhas Lotéricas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      margin-bottom: 40px;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .button {
+      display: inline-block;
+      padding: 20px 40px;
+      font-size: 1.5em;
+      font-weight: bold;
+      text-decoration: none;
+      color: white;
+      border-radius: 10px;
+      box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+      transition: transform 0.2s, box-shadow 0.2s;
+      width: 200px;
+      text-align: center;
+    }
+    .button:hover {
+      transform: translateY(-5px);
+      box-shadow: 8px 8px 20px rgba(0, 0, 0, 0.4);
+    }
+    .lotofacil {
+      background-color: #1e90ff; /* Azul da Lotofácil */
+    }
+    .lotomania {
+      background-color: #ff4500; /* Laranja da Lotomania */
+    }
+    .megasena {
+      background-color: #228b22; /* Verde da Mega Sena */
+    }
+    .maismilionaria {
+      background-color: #9370db; /* Lilás da Mais Milionária */
+    }
+  </style>
+</head>
+<body>
+  <h1>Planilhas Lotéricas</h1>
+  <p>Escolha uma loteria para baixar a planilha correspondente:</p>
+  <div class="container">
+    <a href="Lotofacil/planilha_lotofacil_2025.xlsx" class="button lotofacil">Lotofácil</a>
+    <a href="Lotomania/planilha_lotomania_2025.xlsx" class="button lotomania">Lotomania</a>
+    <a href="MegaSena/planilha_megasena_2025.xlsx" class="button megasena">Mega Sena</a>
+    <a href="MaisMilionaria/planilha_maismilionaria_2025.xlsx" class="button maismilionaria">Mais Milionária</a>
+  </div>
+</body>
+</html>
